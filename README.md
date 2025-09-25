@@ -53,3 +53,5 @@ Bu projeye algoritmayı geliştirerek, yeni özellikler ekleyerek veya kodu opti
 
 ## Lisans
 Bu proje açık kaynaklıdır ve MIT Lisansı altında sunulmaktadır.
+
+![Game Of Life Örneği](https://github.com/Ahmethsnl/Game-of-Life/blob/main/life.png)
